@@ -1,0 +1,60 @@
+# Flutter/Dart/Pub
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+/.dart_tool/
+/.pub-cache/
+pubspec.lock
+
+# Build outputs
+/build/
+
+# iOS
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/Pods/
+**/Runner/GeneratedPluginRegistrant.*
+**/Generated.xcconfig
+**/Podfile.lock
+**/Podfile
+**/Podfile.*
+**/xcuserdata/
+**/DerivedData/
+**/*.mode1v3
+**/*.mode2v3
+**/*.pbxuser
+**/*.perspectivev3
+
+# Android
+**/.gradle/
+**/local.properties
+**/android/.gradle/
+**/android/gradle/gradle-wrapper.jar
+**/android/gradle/gradle-wrapper.properties
+**/android/gradle/wrapper/gradle-wrapper.properties
+**/android/.idea/
+**/android/build/
+**/android/app/build/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Misc
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Keystore
+**/android/key.properties
+**/*.jks
